@@ -1,0 +1,21 @@
+# Local secrets and user-specific configuration
+config.json
+.env
+
+# Downloaded music and generated playlists
+downloads/
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Editor / OS junk
+.vscode/
+.idea/
+*.tmp
+Thumbs.db
+.DS_Store
